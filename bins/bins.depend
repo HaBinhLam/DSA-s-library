@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1757296293 source:d:\baitapcodeblock\bins\coinchange.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+
+1757488008 source:d:\baitapcodeblock\bins\17.cpp
+	<iostream>
+	<vector>
+
